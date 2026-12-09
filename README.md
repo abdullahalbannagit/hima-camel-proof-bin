@@ -26,6 +26,7 @@ Hima is a 3D-printed kit, with no electronics, that turns an ordinary campsite b
 | Bag-rim clamp ring | Grips the bag edge so wind can't lift the bag out |
 | Anchor brackets + sand pegs | Keep the bin upright when pushed or pulled |
 | Brush strip | Keeps fine sand out of the lid gap |
+| Side bag hook | Holds a tied, full bag against the bin until pickup |
 
 Printed in PETG (PLA softens in desert heat). No motors or batteries: nothing for heat and sand to break.
 
@@ -41,7 +42,8 @@ We measure each of these and publish the results here.
 
 | Test | What we measure |
 | --- | --- |
-| Wind test (leaf blower + wind meter) | The wind speed at which items blow out of a normal bin, compared with the Hima bin |
+| Wind test (leaf blower + wind meter) | The wind speed (km/h) at which items blow out of a normal bin, compared with the Hima bin |
+| Force test (luggage scale) | The force (kg) needed to pull the lid open and to tip the bin, compared with a normal bin |
 | Camel-lip test (oven mitts) | How long it takes to open with mitts on versus bare-handed |
 | Sand test | Whether the lock still opens after being buried in sand |
 | Heat test | Whether parts warp after a day in direct sun |
@@ -50,10 +52,11 @@ We measure each of these and publish the results here.
 
 ## Plan to 15 December
 
-- **By 10 Dec:** lock, lid cap and clamp designed (CAD) and first prints done.
-- **7–10 Dec:** bench tests: wind, camel-lip, sand, heat.
-- **12–13 Dec:** field tests: campers at the Liwa camps, camel at the Al Dhafra Festival (Madinat Zayed).
-- **15 Dec:** working kit tested with at least 2 real people; results and videos in this repository.
+- **10 Dec:** buy bins and test tools; book a camel owner.
+- **10–11 Dec:** design the lock, bag clamp and side hook, and start printing.
+- **12 Dec:** bench tests: force (kg) and wind (km/h), normal bin vs Hima.
+- **12–13 Dec:** at least 2 real people test it overnight at a camp.
+- **15 Dec:** results, photos and video in this repository.
 
 ## Repository layout
 
