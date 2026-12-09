@@ -53,6 +53,7 @@ The kit fits one standard bin we buy for the demo. We design every part to its m
 | Bag-rim clamp ring | Grips the bag edge so wind can't lift it out | Printed PETG, snaps over the bin rim |
 | Anchor brackets | Tie the bin to sand pegs so it can't tip | Printed PETG brackets + steel sand pegs + rope |
 | Brush strip | Keeps fine sand out of the lid gap | Bought brush strip, glued to the cap |
+| Side bag hook | Holds a tied, full bag against the bin until pickup, instead of loose on the sand | Printed PETG, bolts to an anchor bracket |
 
 **Print settings (starting point):** PETG, 0.2 mm layers, at least 4 walls, 40% infill on the lock and brackets. Print the lock so pulling forces run along the layers, not across them.
 
@@ -60,20 +61,24 @@ The kit fits one standard bin we buy for the demo. We design every part to its m
 
 We measure each of these and publish the results in this repository.
 
-1. **Wind test.** Leaf blower at both bins, stepping up the speed. Record the wind speed at which each item (bag, bottle, wrapper) leaves each bin.
-2. **Camel-lip test.** Record how long testers take to open it wearing oven mitts, then bare-handed.
-3. **Sand test.** Bury the kit in dry sand, shake it out and try the lock. Repeat several times.
-4. **Heat test.** Leave it a full day in direct sun. Check for warping and that the lock still works.
-5. **Camper test.** At least 2 real campers use the bin for a night, at the Liwa festival camps or a family camp, and give feedback. We count what's in it afterwards.
-6. **Real camel test.** With an owner's permission at the Al Dhafra Festival (Madinat Zayed): dates sealed inside, film the camel's attempt. The owner handles the camel; nothing inside it could swallow.
+1. **Wind test.** Leaf blower at both bins, stepping up the speed. Record the wind speed (km/h) at which each item (bag, bottle, wrapper) leaves each bin.
+2. **Force test.** Using a luggage scale, measure the force (kg) needed to pull the lid open and to tip the bin over, for the normal bin and the Hima bin.
+3. **Camel-lip test.** Record how long testers take to open it wearing oven mitts, then bare-handed.
+4. **Sand test.** Bury the kit in dry sand, shake it out and try the lock. Repeat several times.
+5. **Heat test.** Leave it a full day in direct sun. Check for warping and that the lock still works.
+6. **Camper test.** At least 2 real campers use the bin for a night and give feedback. We count what's in it afterwards, and count bags left beside bins at the Liwa camps.
+7. **Real camel test.** With an owner's permission at the Al Dhafra Festival (Madinat Zayed): dates sealed inside, film the camel's attempt. The owner handles the camel; nothing inside it could swallow.
 
 ## Plan to 15 December
 
-- **By 10 Dec:** lock, lid cap and clamp designed and first prints done.
-- **7–10 Dec:** bench tests: wind, camel-lip, sand, heat.
-- **12–13 Dec:** field tests with campers and a camel.
-- **15 Dec:** working kit tested with at least 2 real people; results and videos added to this repository.
-- **19 Dec:** final MVP and all proof submitted.
+| When | What |
+| --- | --- |
+| 10 Dec | Buy two identical bins, a luggage scale, a wind meter and sand pegs. Book a camel owner for 12–19 Dec. |
+| 10–11 Dec | Design the lock, bag clamp and side hook, and start printing. Backup: a clip-lock lid, bungee cords and sand pegs. |
+| 12 Dec | Bench tests: force to pull the lid open and to tip the bin (kg); wind speed at which the normal bin loses its bag (km/h). |
+| 12–13 Dec | At least 2 real people test it overnight at a camp. Count bags left beside bins at Liwa. |
+| 15 Dec | Results, photos and video uploaded to this repository. |
+| After 15 Dec | Camel test, polish, cost per kit in AED, and a QR code for reporting full bins if time allows. |
 
 ## Risks
 
@@ -82,6 +87,7 @@ We measure each of these and publish the results in this repository.
 | Camels are strong and could knock it over | Anchor test with hard pushes; pegs go deep in sand. |
 | No real camel available | Film the mitten test and the wind test; ask classmates with family camel farms. |
 | Parts warp or break | Print in PETG, test in heat early, keep spare parts printed. |
+| The bin gets full | Campers tie the bag and clip it to the side hook, so it's held down until pickup instead of left loose. |
 
 ## Sources
 
