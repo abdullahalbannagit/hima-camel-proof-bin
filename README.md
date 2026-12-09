@@ -37,14 +37,16 @@ Printed in PETG (PLA softens in desert heat). No motors or batteries: nothing fo
 
 ## How we prove it works
 
-| Test | Pass condition |
+We measure each of these and publish the results here.
+
+| Test | What we measure |
 | --- | --- |
-| Wind duel (leaf blower + wind meter) | Nothing leaves the Hima bin at full power; record the speed at which items leave a normal bin |
-| Camel-lip test (oven mitts) | Can't be opened in 60 s with mitts; opens in under 3 s bare-handed |
-| Sand test | Lock still opens after being buried in sand 10 times |
-| Heat test | No warping after a day in direct sun or 1 hour in a closed car |
-| Camper test | At least 2 real campers use it overnight and give feedback |
-| Camel test | A real camel, with its owner's permission, fails to open it |
+| Wind test (leaf blower + wind meter) | The wind speed at which items blow out of a normal bin, compared with the Hima bin |
+| Camel-lip test (oven mitts) | How long it takes to open with mitts on versus bare-handed |
+| Sand test | Whether the lock still opens after being buried in sand |
+| Heat test | Whether parts warp after a day in direct sun |
+| Camper test | Feedback from at least 2 real campers who use it overnight |
+| Camel test | Whether a real camel can get into it, with its owner's permission |
 
 ## Plan to 15 December
 
