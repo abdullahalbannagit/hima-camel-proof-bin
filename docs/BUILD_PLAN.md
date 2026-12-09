@@ -16,17 +16,17 @@ About one in 100 camel deaths in the UAE is caused by eating plastic left by cam
 - **The plastic ban doesn't solve it.** The UAE's 2026 ban covers thin single-use bags, cups, cutlery and plates, but exempts refuse bags ([Arabian Business](https://www.arabianbusiness.com/culture-society/uae-to-ban-wider-range-of-single-use-plastic-products-from-january-1-2026)). Bottles and rope are not covered.
 - **Al Dhafra is camel country.** The region has 122,977 camels ([Gulf News](https://gulfnews.com/uae/how-abu-dhabi-nurtures-camels-a-thriving-heritage-1.103234048)), and winter desert camping is a weekend habit for many families ([The National](https://www.thenationalnews.com/uae/messy-campers-risk-uae-s-wildlife-with-litter-experts-warn-1.955997)).
 
-## Design requirements
+## Design goals
 
-The kit must beat four things: camel lips, wind, sand and sun. Each has a pass/fail test, so every claim has a measurement behind it.
+The kit is designed to beat four things: camel lips, wind, sand and sun.
 
-| Threat | Requirement | Pass test |
-| --- | --- | --- |
-| Camel lips | Opening needs two moves at once: press a small recessed button and slide the lid. Lips can grab and pull, but can't do both. | A tester wearing thick oven mitts can't open it in 60 seconds. Bare-handed, it opens in under 3 seconds. |
-| Wind | Lid shuts by its own weight. A clamp holds the bag rim so the bag can't lift out. | No item leaves the bin at full leaf-blower power. A normal bin beside it loses items. Wind speed is read on a handheld meter. |
-| Sand | No gaps where sand can jam the latch. Sloped top so sand slides off. | Latch still opens after the kit is buried in dry sand and shaken out. |
-| Sun and heat | Printed in heat-resistant filament (PETG or ASA, not PLA). | No warping after a full day in direct sun, or 1 hour in a closed car. |
-| Tipping | Anchor keeps the bin upright when pushed and pulled like a camel would. | Bin stays standing under a firm two-handed push and pull from each side. |
+| Threat | How the design handles it |
+| --- | --- |
+| Camel lips | Opening needs two moves at once: press a small recessed button and slide the lid. Lips can grab and pull, but can't do both. |
+| Wind | The lid shuts by its own weight, and a clamp holds the bag rim so the bag can't lift out. |
+| Sand | No gaps where sand can jam the latch, and a sloped top so sand slides off. |
+| Sun and heat | Printed in heat-resistant filament (PETG or ASA, not PLA). |
+| Tipping | An anchor keeps the bin upright when pushed and pulled. |
 
 PLA softens at around 60 °C, which a dark surface in the desert sun or a parked car can reach. PETG handles more heat; ASA also resists UV but usually needs an enclosed printer.
 
@@ -58,12 +58,14 @@ The kit fits one standard bin we buy for the demo. We design every part to its m
 
 ## Tests and evidence
 
-1. **Wind duel.** Leaf blower at both bins, stepping up the speed. Record the wind speed at which each item (bag, bottle, wrapper) leaves the normal bin, and confirm nothing leaves the Hima bin.
-2. **Camel-lip test.** Testers try to open it wearing oven mitts for 60 seconds, then bare-handed. Record times.
-3. **Sand test.** Bury the kit in dry sand, shake it out, open the lock. Repeat 10 times.
-4. **Heat test.** A full day in direct sun, plus 1 hour in a closed car. Check for warping and that the lock still works.
+We measure each of these and publish the results in this repository.
+
+1. **Wind test.** Leaf blower at both bins, stepping up the speed. Record the wind speed at which each item (bag, bottle, wrapper) leaves each bin.
+2. **Camel-lip test.** Record how long testers take to open it wearing oven mitts, then bare-handed.
+3. **Sand test.** Bury the kit in dry sand, shake it out and try the lock. Repeat several times.
+4. **Heat test.** Leave it a full day in direct sun. Check for warping and that the lock still works.
 5. **Camper test.** At least 2 real campers use the bin for a night, at the Liwa festival camps or a family camp, and give feedback. We count what's in it afterwards.
-6. **Real camel test.** With an owner's permission at the Al Dhafra Festival (Madinat Zayed): dates sealed inside, film the camel trying and failing. The owner handles the camel; nothing inside it could swallow.
+6. **Real camel test.** With an owner's permission at the Al Dhafra Festival (Madinat Zayed): dates sealed inside, film the camel's attempt. The owner handles the camel; nothing inside it could swallow.
 
 ## Plan to 15 December
 
@@ -78,7 +80,7 @@ The kit fits one standard bin we buy for the demo. We design every part to its m
 | Risk | Plan |
 | --- | --- |
 | Camels are strong and could knock it over | Anchor test with hard pushes; pegs go deep in sand. |
-| No real camel available | Film the mitten test and the wind duel; ask classmates with family camel farms. |
+| No real camel available | Film the mitten test and the wind test; ask classmates with family camel farms. |
 | Parts warp or break | Print in PETG, test in heat early, keep spare parts printed. |
 
 ## Sources
