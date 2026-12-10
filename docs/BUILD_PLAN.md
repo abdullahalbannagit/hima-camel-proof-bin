@@ -4,7 +4,7 @@ Team M4 · Tatweer Hackathon Edition 2 · Track 1: Environment
 
 ## Summary
 
-Hima (حِمى) is a 3D-printed kit that makes an ordinary campsite bin camel-proof, wind-proof and sand-proof, with no electronics. It has three parts: a lock that a camel's lips cannot open, a clamp that stops bags blowing out, and an anchor that keeps the bin standing in sand.
+Hima (حِمى) is a kit that makes an ordinary campsite bin camel-proof, wind-proof and sand-proof, with no electronics. It has three parts: a 3D-printed lock that a camel's lips cannot open, an elastic band that stops bags blowing out, and four screw-in sand pegs with straps that keep the bin standing. Only the lock is printed. Everything else is bought.
 
 We build it as a retrofit kit, not a whole bin, because our printer cannot print a full bin. A kit also fits the bins municipalities already place at campsites. Testing happens at the Liwa International Festival camps and the Al Dhafra Festival, both running during the build phase.
 
@@ -22,11 +22,11 @@ The kit is designed to beat four things: camel lips, wind, sand and sun.
 
 | Threat | How the design handles it |
 | --- | --- |
-| Camel lips | Opening needs two moves at once: press a small recessed button and slide the lid. Lips can grab and pull, but can't do both. |
-| Wind | The lid shuts by its own weight, and a clamp holds the bag rim so the bag can't lift out. |
-| Sand | No gaps where sand can jam the latch, and a sloped top so sand slides off. |
+| Camel lips | Opening needs two moves in order: press a small button at the bottom of a finger-sized well, then slide the handle back. Pulling the handle first locks the button harder. Lips can grab and pull, but can't do both. |
+| Wind | The lock holds the lid shut, and an elastic band holds the bag over the rim so it can't lift out. |
+| Sand | Wide clearances and drain slots in the lock, so grains fall through instead of jamming it. |
 | Sun and heat | Printed in heat-resistant filament (PETG or ASA, not PLA). |
-| Tipping | An anchor keeps the bin upright when pushed and pulled. |
+| Tipping | Four screw-in sand pegs, one at each corner, strapped to tie rings on the bin. |
 
 PLA softens at around 60 °C, which a dark surface in the desert sun or a parked car can reach. PETG handles more heat; ASA also resists UV but usually needs an enclosed printer.
 
@@ -36,11 +36,11 @@ We will not use motors. Sand jams gears and wears out seals, and a motor needs a
 
 The design clears sand without power:
 
-- **Sloped, domed lid** so wind and gravity slide sand off instead of piling it up.
-- **Raised base on the anchor** so the bin sits above drifting sand, not in it.
-- **Sand-escape slots** at the bottom of the latch housing, so grains fall through instead of packing.
-- **Brush strip around the lid** to keep fine sand out of the gap.
-- **Few moving parts with wide gaps:** one latch and one hinge. Large clearances don't jam.
+- **Sand-escape slots** in the lock housing, its guard rail and the button well, so grains fall through instead of packing.
+- **Wide gaps:** 0.6 mm per side and 1.2 mm on top around the bolt, larger than most dune grains (0.125 to 0.35 mm).
+- **Few moving parts:** one bolt with its spring printed in, and the bin's own hinge.
+
+We dropped the domed lid cap from the first plan. It was one more large part to print by 15 December, and most bin lids already slope a little. Sand that settles on the lid is brushed off by hand.
 
 ## What we build
 
@@ -48,21 +48,21 @@ The kit fits one standard bin we buy for the demo. We design every part to its m
 
 | Part | What it does | Made from |
 | --- | --- | --- |
-| Press-and-slide lock | Keeps the lid shut against lips, wind and tugging | Printed PETG + one small spring |
-| Domed lid cap | Sheds sand, closes by its own weight | Printed PETG, in sections if the bed is too small |
-| Bag-rim clamp ring | Grips the bag edge so wind can't lift it out | Printed PETG, snaps over the bin rim |
-| Anchor brackets | Tie the bin to sand pegs so it can't tip | Printed PETG brackets + steel sand pegs + rope |
-| Brush strip | Keeps fine sand out of the lid gap | Bought brush strip, glued to the cap |
-| Side bag hook | Holds a tied, full bag against the bin until pickup, instead of loose on the sand | Printed PETG, bolts to an anchor bracket |
+| Press-and-slide lock | Keeps the lid shut against lips, wind and tugging | **Printed** PETG: housing, bolt (spring printed in, no metal spring) and keeper; M4 screws |
+| Elastic bag band | Holds the bag over the rim so wind can't lift it out | Bought elastic band or bungee loop |
+| Sand pegs, straps, tie rings | Hold the bin upright in wind and when pushed | Bought: 4 screw-in 40 cm sand pegs, 4 straps or steel cables (no rope: rope is found in dead camels' stomachs), 4 tie rings |
+| Instruction sticker | How to open and lock, and what to do when the bin is full | Printed at a copy shop on weatherproof vinyl, Arabic first, English underneath |
 
-**Print settings (starting point):** PETG, 0.2 mm layers, at least 4 walls, 40% infill on the lock and brackets. Print the lock so pulling forces run along the layers, not across them.
+There is no hook or rack for full bags. A full bag hung or left outside the bin is what a camel can reach and tear open, so the sticker says: "Full? Tie the bag and take it to your car or the collection point."
+
+**Print settings (starting point):** PETG, 0.2 mm layers, at least 4 walls, 100% infill on the bolt and keeper, 40% on the housing. Print the lock so pulling forces run along the layers, not across them.
 
 ## Tests and evidence
 
 We measure each of these and publish the results in this repository.
 
 1. **Wind test.** Leaf blower at both bins, stepping up the speed. Record the wind speed (km/h) at which each item (bag, bottle, wrapper) leaves each bin.
-2. **Force test.** Using a luggage scale, measure the force (kg) needed to pull the lid open and to tip the bin over, for the normal bin and the Hima bin.
+2. **Force test.** Using a luggage scale, measure the force (kg) needed to pull the lid open and to tip the bin over, for the normal bin and the Hima bin. Pull up on the front corner of the lid furthest from the lock too: a plastic lid flexes, and lips must not get under it. Also pull each sand peg out along its strap to see how much it holds.
 3. **Camel-lip test.** Record how long testers take to open it wearing oven mitts, then bare-handed.
 4. **Sand test.** Bury the kit in dry sand, shake it out and try the lock. Repeat several times.
 5. **Heat test.** Leave it a full day in direct sun. Check for warping and that the lock still works.
@@ -74,7 +74,7 @@ We measure each of these and publish the results in this repository.
 | When | What |
 | --- | --- |
 | 10 Dec | Buy two identical bins, a luggage scale, a wind meter and sand pegs. Book a camel owner for 12–19 Dec. |
-| 10–11 Dec | Design the lock, bag clamp and side hook, and start printing. Backup: a clip-lock lid, bungee cords and sand pegs. |
+| 10–11 Dec | Lock designed and checked on the computer. Print the fit test, then the lock. Backup: a clip-lock lid, bungee cords and sand pegs. |
 | 12 Dec | Bench tests: force to pull the lid open and to tip the bin (kg); wind speed at which the normal bin loses its bag (km/h). |
 | 12–13 Dec | At least 2 real people test it overnight at a camp. Count bags left beside bins at Liwa. |
 | 15 Dec | Results, photos and video uploaded to this repository. |
@@ -87,10 +87,13 @@ We measure each of these and publish the results in this repository.
 | Camels are strong and could knock it over | Anchor test with hard pushes; pegs go deep in sand. |
 | No real camel available | Film the mitten test and the wind test; ask classmates with family camel farms. |
 | Parts warp or break | Print in PETG, test in heat early, keep spare parts printed. |
-| The bin gets full | Campers tie the bag and clip it to the side hook, so it's held down until pickup instead of left loose. |
+| The bin gets full | The sticker tells campers to tie the bag and take it to their car or the collection point. We count bags left beside bins at Liwa to see if that works. |
+| The lid lifts at a corner | Corner pull test. If a corner lifts enough for lips to get under, add a second lock. |
+| Sticker wording is wrong | A native Arabic reader checks the Arabic before we print. |
 
 ## Sources
 
+- [The plight of camels eating plastic waste](https://hdl.handle.net/11250/2764304) – Eriksen, Lusher, Nixon and Wernery, Journal of Arid Environments, 2021
 - [Hundreds of UAE camels have died from eating plastic bags, study shows](https://www.thenationalnews.com/uae/environment/uae-recycling-hundreds-of-uae-camels-have-died-from-eating-plastic-bags-study-shows-1.1117788) – The National
 - [UAE to ban wider range of single-use plastic products from January 1, 2026](https://www.arabianbusiness.com/culture-society/uae-to-ban-wider-range-of-single-use-plastic-products-from-january-1-2026) – Arabian Business
 - [How Abu Dhabi nurtures camels, a thriving heritage](https://gulfnews.com/uae/how-abu-dhabi-nurtures-camels-a-thriving-heritage-1.103234048) – Gulf News
